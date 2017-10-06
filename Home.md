@@ -8,7 +8,7 @@ There are three VMs, all running [Docker](https://docs.docker.com) which hosts a
 
 This is the **development** machine.
 
-  - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. It's the default docker install with minimal plugins. I connected as root and added [sbt-extras](https://github.com/paulp/sbt-extras) in `/usr/local/bin`.
+  - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. Other required software here: JDK 8, git, sbt-extras. The `jenkins` user needs to be in the `docker` group.
 
 The other services are hosted in Docker:
 
