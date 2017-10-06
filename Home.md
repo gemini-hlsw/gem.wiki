@@ -8,7 +8,9 @@ There are three VMs, all running [Docker](https://docs.docker.com) which hosts a
 
 This is the **development** machine.
 
-  - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. Other required software here: JDK 8, git, sbt-extras. The `jenkins` user needs to be in the `docker` group.
+  - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem.
+  - To support Jenkins we also installed JDK 8, git, and sbt-extras.
+  - The `jenkins` user is created by the installer but needs to be added to the `docker` group.
 
 The other services are hosted in Docker:
 
