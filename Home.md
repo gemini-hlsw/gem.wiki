@@ -2,14 +2,17 @@
 
 ## Gem Environment and Services
 
-There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services. Nothing else is running on the "bare" OS. ITG set up the machines and docker for us.
+There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services other than Jenkins. ITG set up the machines and docker for us.
 
 ### sbfocsdev-lv1
 
 This is the **development** machine.
 
-  - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
   - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. It's the default docker install with minimal plugins. I connected as root and added [sbt-extras](https://github.com/paulp/sbt-extras) in `/usr/local/bin`.
+
+The other services are hosted in Docker:
+
+  - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
   - Docker Registry is a service that stores the docker images we create. It has no web UI.
 
 ### sbfocstest-lv1
