@@ -6,7 +6,7 @@ There are three VMs, all running [Docker](https://docs.docker.com) which hosts a
 
 This is the **development** machine.
 
-  - You can use [Portainer](http://sbfocsdec-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
+  - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
   - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem.
   - Docker Registry is a service that stores the docker images we create. It has no web UI.
 
