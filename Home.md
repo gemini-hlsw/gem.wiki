@@ -16,6 +16,7 @@ The other services are hosted in Docker:
 
   - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
   - Docker Registry is a service that stores the docker images we create. It has no web UI.
+    - The certs provided by ITS aren't valid and I don't know how to fix it, so for now if you wish to push to this repository you must add `sbfocsdev-lv1.cl.gemini.edu` to your list of insecure registries as described [here](https://docs.docker.com/registry/insecure/#deploy-a-plain-http-registry). Furthermore you will need to add `172.16.5.58` as a nameserver on the docker VM as described [here](https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117/2).
 
 ### sbfocstest-lv1
 
