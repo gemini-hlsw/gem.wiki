@@ -15,9 +15,21 @@ This is the **development** machine.
 The other services are hosted in Docker:
 
   - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
-  - Docker Registry is a service that stores the docker images we create. It has no web UI.
+  - Docker Registry is a service that stores the docker images we create. It has no web UI. I launched it from `~rnorris` as follows:
 
-The certs provided by ITS aren't valid and I don't know how to fix it, so for now if you wish to push to this repository you must add `sbfocsdev-lv1.cl.gemini.edu` to your list of insecure registries as described [here](https://docs.docker.com/registry/insecure/#deploy-a-plain-http-registry). Furthermore if you're on the mac. you will need to add `172.16.5.58` as a nameserver on the docker VM as described [here](https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117/2) (note that you have to do this every time you restart Docker).
+```
+docker run -d \
+  --restart=always \
+  --name registry \
+  -v `pwd`/certs:/certs \
+  -e REGISTRY_HTTP_ADDR=0.0.0.0:443 \
+  -e REGISTRY_HTTP_TLS_CERTIFICATE=/certs/sbfocsdev-lv1.cer \
+  -e REGISTRY_HTTP_TLS_KEY=/certs/sbfocsdev-lv1.key \
+  -p 443:443 \
+  registry:2
+```
+
+My `certs/` directory contains the `all-certs/` certificates with the intermediate `.pem` file prepended to each host's cert. Not that this matters since the certs provided aren't valid and I don't know how to fix it, but there you go. So for now if you wish to push to this repository you must add `sbfocsdev-lv1.cl.gemini.edu` to your list of insecure registries as described [here](https://docs.docker.com/registry/insecure/#deploy-a-plain-http-registry). Furthermore if you're on the mac. you will need to add `172.16.5.58` as a nameserver on the docker VM as described [here](https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117/2) (note that you have to do this every time you restart Docker).
 
 ### sbfocstest-lv1
 
