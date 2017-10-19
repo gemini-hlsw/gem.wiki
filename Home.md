@@ -14,7 +14,12 @@ This is the **development** machine.
 
 The other services are hosted in Docker:
 
-  - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine.
+  - You can use [Portainer](http://sbfocsdev-lv1.cl.gemini.edu:9000) to manage and monitor this machine. On this and all other machines it was launched as follows:
+
+```
+docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v /opt/portainer:/data portainer/portainer
+```
+
   - Docker Registry is a service that stores the docker images we create. It has no web UI. I launched it from `~rnorris` as follows:
 
 ```
