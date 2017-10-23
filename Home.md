@@ -10,7 +10,7 @@ This is the **development** machine. It hosts the following:
 
   - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. Ask Rob for login information.
   - To support Jenkins we also installed JDK 8, git, and sbt-extras.
-  - The `jenkins` user was created by the installer but needed be added to the `docker` group. *This user needs to be added similarly on the other machines and in all cases needs a password set. We then need to set up SSL so `jenkins` can ssh between machines transparently. There is an outstanding ticket for this.*
+  - The `jenkins` user was created by the installer but needed be added to the `docker` group. *This user needs to be added similarly on the other machines and needs to be set up wit keys so `jenkins` can ssh between machines transparently. There is an [outstanding ticket](https://osc.cl.gemini.edu/servicedesk/customer/portal/1/SD-391) for this.*
 
 The other services are hosted in Docker:
 
