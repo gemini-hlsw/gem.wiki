@@ -2,7 +2,7 @@
 
 ## Gem Environment and Services
 
-There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services other than Jenkins. ITG set up the machines and docker for us. I installed `nmap-ncat` on all machines as well since we need `nc` to check for port availability.
+There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services other than Jenkins. ISG set up the machines and docker for us.
 
 ### sbfocsdev-lv1
 
@@ -10,7 +10,7 @@ This is the **development** machine. It hosts the following:
 
   - [Jenkins](http://sbfocsdev-lv1.cl.gemini.edu:8080) is for building and deploying Gem. Ask Rob for login information.
   - To support Jenkins we also installed JDK 8, git, and sbt-extras.
-  - The `jenkins` user was created by the installer but needed be added to the `docker` group. *This user needs to be added similarly on the other machines and needs to be set up wit keys so `jenkins` can ssh between machines transparently. There is an [outstanding ticket](https://osc.cl.gemini.edu/servicedesk/customer/portal/1/SD-391) for this.*
+  - The `jenkins` user was created by the installer but needed be added to the `docker` group. This user was also added by ISG on the other machines with the same group, and keys so `jenkins` can ssh between machines transparently.
 
 The other services are hosted in Docker:
 
