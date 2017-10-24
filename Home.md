@@ -2,7 +2,7 @@
 
 ## Gem Environment and Services
 
-There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services other than Jenkins. ITG set up the machines and docker for us.
+There are three VMs, all running [Docker](https://docs.docker.com) which hosts all services other than Jenkins. ITG set up the machines and docker for us. I installed `nmap-ncat` on all machines as well since we need `nc` to check for port availability.
 
 ### sbfocsdev-lv1
 
